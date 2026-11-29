@@ -16,9 +16,9 @@ Suggests:
     knitr,
     prettydoc
 NeedsCompilation: no
-Maintainer: Sainath Adapa <adapasainath@gmail.com>
+Maintainer: Sainath Adapa <4915751+sainathadapa@users.noreply.github.com>
 Authors@R: c(
-  person("Sainath", "Adapa", email = "adapasainath@gmail.com", role = c("aut", "cre")),
+  person("Sainath", "Adapa", email = "4915751+sainathadapa@users.noreply.github.com", role = c("aut", "cre")),
   person("Nitin", "Madasu", email = "nitin.mdsu@gmail.com", role = c("aut"))
   )
 VignetteBuilder: knitr
